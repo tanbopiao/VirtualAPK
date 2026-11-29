@@ -130,3 +130,13 @@ Welcome to contribute by creating issues or sending pull requests. See [Contribu
 # License
 
 VirtualAPK is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file.
+
+---
+
+## 保存说明（tanbopiao 保存线收编）
+
+> 本仓库为 tanbopiao 保存线收编仓（2026-11-29 落位），用于架构研究与深读，文章发布于 huodouai.com 生态社区（agentcontent 频道）；不用于对外服务分发。
+
+- 上游：didi/VirtualAPK（未归档，末次提交约 2022）
+- 许可：Apache-2.0（归外，可按许可对外服务）
+- 保存定位：架构深读素材；上游仍活跃，深读时注意对照上游最新
