@@ -142,3 +142,9 @@ VirtualAPK is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) 
 - 保存定位：架构深读素材；按「已定格上游」口径研究
 - 保存价值：Android 插件化容器样本：宿主私有机制依赖与升级失效的典型案例
 - 利用方案：深读（插件化原理与失效模式）；考题已提炼
+
+
+## Preservation note
+
+This repository is a preservation fork of didi/VirtualAPK. The upstream project has been archived and is no longer actively maintained; This fork keeps the code
+publicly accessible for study and reference. The original license terms apply.
